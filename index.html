@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 22nd Birthday, Emma</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400;1,600&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{--blue:#2f6bff;--sky:#7db4ff;--pink:#ff7eb6;--ink:#14224d;--blush:#ffe3ef}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#8fc0ff,#d8e8ff 40%,#fff 70%,var(--blush));line-height:1.6}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:90}
+.pg{position:absolute;inset:0 0 76px;overflow-y:auto;padding:24px 20px 10px;display:none;flex-direction:column;align-items:center;text-align:center}.pg::before,.pg::after{content:"";flex:1 0 0}
+.pg.on{display:flex;animation:in .5s ease both}.pg.back{animation-name:inb}
+@keyframes in{from{opacity:0}}@keyframes inb{from{opacity:0}}
+.w{width:100%;max-width:520px}
+h2{font-size:clamp(1.6rem,6vw,2.2rem);font-style:italic;font-weight:600;margin-bottom:16px}
+.btn{font:800 1rem Nunito;border:0;border-radius:999px;padding:13px 28px;background:linear-gradient(135deg,var(--blue),var(--pink));color:#fff;cursor:pointer;box-shadow:0 8px 22px rgba(47,107,255,.3)}
+.btn.w2{background:#fff;color:var(--blue)}
+.btn:focus-visible,.o:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+#gate{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:linear-gradient(180deg,#2f6bff,#7db4ff 55%,#ffb6d5);color:#fff;transition:transform 1.3s cubic-bezier(.7,0,.2,1)}
+#gate.open{transform:translateY(-105%)}
+#gate h1{font-size:clamp(1.9rem,8vw,3.2rem);font-weight:400;font-style:italic}
+#gate p{margin:10px 0 26px}.gift{font-size:5rem;background:none;border:0;cursor:pointer}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-4deg)}}
+#nav{position:fixed;left:0;right:0;bottom:0;height:76px;z-index:70;display:none;align-items:center;justify-content:space-between;padding:0 16px calc(env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.75);backdrop-filter:blur(8px)}
+#nav .btn{padding:11px 20px}#nav .btn:disabled{opacity:.35}
+#cnt{font-weight:800;font-size:.9rem}
+.age{font-family:Fraunces,serif;font-weight:700;font-size:clamp(5rem,26vw,9rem);line-height:.9;color:#fff;text-shadow:0 8px 30px rgba(47,107,255,.5);letter-spacing:-.04em}
+.ph{width:100%;max-height:46vh;object-fit:cover;border-radius:26px;border:5px solid #fff;box-shadow:0 16px 40px rgba(20,34,77,.25)}
+.hero .ph{width:min(62vw,240px);aspect-ratio:3/4;margin:10px 0}
+.bl{position:fixed;bottom:-130px;width:64px;height:80px;z-index:60;cursor:pointer;border-radius:50% 50% 46% 46%/58% 58% 42% 42%;background:radial-gradient(circle at 30% 24%,rgba(255,255,255,.9) 0 7%,transparent 8%),radial-gradient(circle at 38% 34%,var(--c),var(--d) 92%);box-shadow:inset -6px -8px 14px rgba(0,0,0,.18);animation:rise var(--t) linear forwards}
+.bl::before{content:"";position:absolute;left:50%;top:97%;width:12px;height:10px;margin-left:-6px;background:var(--d);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.bl::after{content:"";position:absolute;left:50%;top:104%;width:2px;height:60px;background:linear-gradient(rgba(20,34,77,.4),transparent)}
+@keyframes rise{to{bottom:112vh}}@keyframes sway{50%{margin-left:26px}}
+.bub{max-width:85%;padding:11px 16px;border-radius:20px;margin:6px 0;font-weight:600;animation:in .4s both;text-align:left}
+.bub.b{background:#fff;border-bottom-left-radius:4px;align-self:flex-start}.bub.e{background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chat{display:flex;flex-direction:column;width:100%;margin-bottom:14px;min-height:240px}
+.news{background:#c1121f;color:#fff;font-weight:800;padding:6px 12px;border-radius:8px;margin-bottom:12px;font-size:.85rem}
+.paper{background:#fffdfb;border-radius:24px;padding:22px;box-shadow:0 14px 40px rgba(47,107,255,.18);font-family:Fraunces,serif;line-height:1.8;text-align:left;white-space:pre-wrap;max-height:52vh;overflow-y:auto;margin-bottom:14px}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+.cap{margin:12px 0;font-style:italic;font-family:Fraunces,serif;min-height:3em}
+.tl{border-left:3px dotted var(--pink);margin-left:8px;padding-left:22px;text-align:left}
+.tl div{margin-bottom:16px;position:relative}.tl div::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 2px var(--pink)}
+.tl h3{font-size:1.05rem;font-style:italic}.tl p{font-size:.93rem}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.card{position:relative;height:118px;border:0;background:none;font:inherit;color:inherit;cursor:pointer;perspective:700px}
+.card i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px;border-radius:18px;backface-visibility:hidden;transition:transform .6s;font-style:normal;font-size:.88rem;font-weight:600}
+.card .f{background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;font-size:1.9rem}.card .b{background:#fff;transform:rotateY(180deg);border:2px solid var(--pink)}
+.card.on .f{transform:rotateY(-180deg)}.card.on .b{transform:none}
+.quiz{background:#fff;border-radius:24px;padding:20px;box-shadow:0 14px 40px rgba(47,107,255,.15);width:100%;text-align:left}
+.quiz .q{font-size:.8rem;font-weight:800;color:var(--pink)}.o{display:block;width:100%;margin-top:9px;padding:12px 14px;text-align:left;font:600 .98rem Nunito;border-radius:14px;border:2px solid #dbe6ff;background:#f6f9ff;color:var(--ink);cursor:pointer}
+.o.ok{background:#d9f7e6;border-color:#38b872}.o.no{background:#ffe0e0;border-color:#e86a6a}.o.pick{background:#fff0f7;border-color:var(--pink)}
+.say{margin-top:12px;font-style:italic;min-height:2.8em}
+.th{display:grid;gap:10px;width:100%;text-align:left}.th div{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 6px 18px rgba(47,107,255,.12);font-size:.93rem}
+.th b{font-family:Fraunces,serif;font-size:1.02rem}
+#wish{margin:18px 0;font:italic 1.15rem Fraunces,serif;opacity:0;transition:opacity 1.2s}#wish.show{opacity:1}
+a.song{color:var(--blue);font-weight:800}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="gate"><button class="gift" id="gift" aria-label="Open your gift">🎁</button><h1>Emma, a gift is waiting for you.</h1><p>Made by hand, with a lot of heart.</p><button class="btn w2" id="open">Tap to open your gift</button></div>
+
+<main id="stage">
+<section class="pg hero"><div class="age">22</div><h1 style="font-size:clamp(1.7rem,7vw,2.6rem);font-style:italic">Happy Birthday, Emma</h1><img class="ph" id="h0" alt="Emma"><p>Pop the balloons. Then smile and tap Next 😊</p></section>
+
+<section class="pg"><div class="w"><h2>A short scene</h2><div class="news">BREAKING NEWS: Local woman turns 22, still hungry</div><div class="chat" id="chat"></div><button class="btn" id="line">Next line</button></div></section>
+
+<section class="pg"><div class="w"><h2>A letter, just for you</h2><div class="paper" id="letter"></div></div></section>
+
+<section class="pg"><div class="w"><h2>Our favourite moments</h2><img class="ph" id="gimg" alt="Emma"><p class="cap" id="gcap"></p><div class="row"><button class="btn w2" id="gp">◀</button><span id="gn" style="font-weight:800"></span><button class="btn w2" id="gx">▶</button></div></div></section>
+
+<section class="pg"><div class="w"><h2>Where we have been</h2><div class="tl">
+<div><h3>The S.6 vacation</h3><p>Where the story began. Exams behind us, a future ahead, and somehow we stayed.</p></div>
+<div><h3>The meals and your father</h3><p>You cooked for me, and I chatted with your father like an in-law in training.</p></div>
+<div><h3>The visits when you were out</h3><p>I came to check on your parents, Mukasa, Isaiah and Isaac. You were not home, but I was always family.</p></div>
+<div><h3>The long nights on the phone</h3><p>Laughter, tears, your whole heart, and even the missed calls that said “I was thinking of you.”</p></div>
+<div><h3>Today</h3><p>Still here. Still your buddy. Still glad it is you.</p></div></div></div></section>
+
+<section class="pg"><div class="w"><h2>Reasons you are amazing</h2><p style="margin-bottom:12px">Tap a card to open it.</p><div class="cards" id="cards"></div></div></section>
+
+<section class="pg"><div class="w"><h2>How well do we know you?</h2><div class="quiz" id="quiz"></div></div></section>
+
+<section class="pg"><div class="w"><h2>A vote of thanks</h2><p style="margin-bottom:12px">Today, on Emma’s behalf and mine, thank you to…</p><div class="th">
+<div><b>Her parents 🏡</b><br>For raising a daughter with a kind heart and a loud laugh.</div>
+<div><b>Her family 💙</b><br>For the love, the meals and the open door.</div>
+<div><b>Her friends 🌟</b><br>For the fun, the football and the company.</div>
+<div><b>Her students 📚</b><br>The class she leads as class representative at campus. Thank you for trusting her voice.</div>
+<div><b>Everyone who makes her smile 😊</b><br>You make her world brighter. Please keep doing it.</div></div></div></section>
+
+<section class="pg"><div class="w"><h2>One last thing</h2><p>Close your eyes. Think of your biggest dream. Then tap.</p><p style="margin:14px 0"><button class="btn" id="wishBtn">Make a wish 🌹</button></p><p id="wish">May every wish and every dream you carry come true, Emma. May you always feel as safe and loved as you make others feel.<br><br>Happy 22nd birthday. Your buddy.</p><a class="song" href="https://www.youtube.com/results?search_query=Ayra+Starr+Heaven+Baby" target="_blank" rel="noopener">♪ Play “Heaven Baby” by Ayra Starr</a></div></section>
+</main>
+<nav id="nav"><button class="btn w2" id="pv">◀ Back</button><span id="cnt"></span><button class="btn" id="nx">Next 😊</button></nav>
+
+<script>
+const PH=["p1.jpg", "p2.jpg", "p3.jpg", "p4.jpg", "p5.jpg", "p6.jpg", "p7.jpg", "p8.jpg", "p9.jpg", "p10.jpg", "p11.jpg"];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#h0').src=PH[0];
+// ---------- effects ----------
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,P=[];
+const rs=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};addEventListener('resize',rs);rs();
+const EM=['🌹','⭐','🌹','✨'];
+function fx(x,y,n=26){for(let i=0;i<n;i++){const a=Math.random()*6.28,v=3+Math.random()*8;P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-5,e:EM[i%EM.length],s:16+Math.random()*16,r:Math.random()*6,l:90+Math.random()*50})}}
+function rain(n=40){for(let i=0;i<n;i++)setTimeout(()=>P.push({x:Math.random()*W,y:-30,vx:Math.random()*2-1,vy:2+Math.random()*3,e:EM[i%EM.length],s:20+Math.random()*14,r:0,l:300,g:.02}),i*110)}
+(function f(){cx.clearRect(0,0,W,H);P=P.filter(p=>p.l-->0&&p.y<H+40);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=p.g||.25;p.vx*=.99;p.r+=.05;cx.save();cx.translate(p.x,p.y);cx.rotate(Math.sin(p.r)*.6);cx.globalAlpha=Math.min(1,p.l/30);cx.font=p.s+'px serif';cx.fillText(p.e,-p.s/2,0);cx.restore()}requestAnimationFrame(f)})();
+document.addEventListener('click',e=>{if(e.target.closest('button'))fx(e.clientX,e.clientY,8)});
+function balloon(){if($$('.bl').length>3)return;const b=document.createElement('div'),c=[['#ff5c9d','#c2185b'],['#4f8bff','#1747c9'],['#fff','#aab8e0'],['#ff9ec9','#e0559a'],['#7db4ff','#3f77d8']][Math.random()*5|0];
+b.className='bl';b.style.cssText=`left:${Math.random()*86}vw;--c:${c[0]};--d:${c[1]};--t:${11+Math.random()*7}s`;
+b.onclick=e=>{e.stopPropagation();const r=b.getBoundingClientRect();fx(r.left+32,r.top+40,8);b.remove()};
+document.body.appendChild(b);setTimeout(()=>b.remove(),19000)}
+setInterval(balloon,6500);
+// ---------- pages ----------
+const pg=$$('.pg');let cur=0;
+function go(i,back){cur=Math.max(0,Math.min(pg.length-1,i));pg.forEach((p,k)=>{p.classList.toggle('on',k===cur);p.classList.toggle('back',!!back)});pg[cur].scrollTop=0;$('#cnt').textContent=(cur+1)+' / '+pg.length;$('#pv').disabled=!cur;$('#nx').disabled=cur===pg.length-1}
+$('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1,1);
+let sx=0;addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(e.target.closest('.paper,.quiz'))return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>70)d<0?go(cur+1):go(cur-1,1)},{passive:true});
+function openGate(){$('#gate').classList.add('open');$('#nav').style.display='flex';fx(W/2,H/2,14);for(let i=0;i<3;i++)setTimeout(balloon,i*600);go(0);setTimeout(()=>$('#gate').style.display='none',1400)}
+$('#open').onclick=$('#gift').onclick=openGate;
+// skit
+const SK=[['b','Happy birthday, Emma! 🎂'],['e','Thank you. Where is my cake?'],['b','It is inside this website.'],['e','Can I eat a website?'],['b','Only if you are very hungry. And an Arsenal fan.'],['e','I am both. Open it.'],['b','Ladies and gentlemen, she has been awake six minutes and is already demanding food.'],['e','Doing violence is my love language, buddy. Remember that. 😌']];
+let si=0;$('#line').onclick=()=>{if(si>=SK.length)return go(cur+1);const[a,t]=SK[si++],d=document.createElement('div');d.className='bub '+a;d.textContent=t;$('#chat').appendChild(d);d.scrollIntoView({block:'nearest'});if(si>=SK.length)$('#line').textContent='Next page 😊'};
+// letter + voice
+const L=`Dear Emma,
+
+Happy 22nd birthday.
+
+Some people arrive like a loud song, and some like a quiet sunrise. You manage to be both. One moment you are jumpy and hilarious, and the next you are calm and telling me you feel safe. I have never taken that sentence lightly.
+
+We began as friends in the S.6 vacation. Since then there have been long nights on the phone, tears and laughter in the same hour, missed calls that still said I care, and a family that welcomed me as one of their own. Thank you for that.
+
+You support Arsenal with a faith that deserves a trophy. You sleep like it is an Olympic sport, and you disturb people with such love that you call it violence. You even break a promise or tell a small lie now and then, and somehow I still forgive you. Do not let it go to your head. Maybe a little.
+
+I wish you this: that every dream you carry comes true, that your heart stays as light as your laughter, and that you always know you are seen, valued and cared for.
+
+I promise to stay a good person to you, for as long as you stay a good one to me.
+
+Happy birthday, Emma. Thank you for being you.
+
+Your buddy`;
+$('#letter').textContent=L;
+// gallery
+const CAP=['The model. Please clap. 👏','Sunday best, looking blessed.','Football spirit, fully on.','Pink beanie, purple shades, zero apology.','Salute to the camera. Respect.','The “I was told there would be food” face.','Pose level: effortless.','Palm in hand, grace in her walk.','Nap time. Do not disturb. 😴','The smile that wins every argument.','The squad that keeps you laughing. 💙'];
+const GO=[0,3,1,7,2,4,6,9,8,5,10];let gi=0;
+function gs(d){gi=(gi+d+GO.length)%GO.length;$('#gimg').src=PH[GO[gi]];$('#gcap').textContent=CAP[GO[gi]];$('#gn').textContent=(gi+1)+' / '+GO.length}
+$('#gp').onclick=()=>gs(-1);$('#gx').onclick=()=>gs(1);$('#gimg').onclick=()=>gs(1);gs(0);
+// reasons
+const R=[['💙','You make people feel safe.'],['😂','Your humour shows up exactly when needed.'],['⚽','Your loyalty to Arsenal is truly rare.'],['🎶','You carry music in your heart.'],['🌸','You are soft and strong at once.'],['📚','You lead your classmates with a real voice.'],['🌙','You listen to a late-night story and never rush it.'],['✨','You are simply Emma, and that is enough.']];
+$('#cards').innerHTML=R.map(r=>`<button class="card"><i class="f">${r[0]}</i><i class="b">${r[1]}</i></button>`).join('');
+$$('.card').forEach(c=>c.onclick=()=>c.classList.toggle('on'));
+// quiz: [question, options, correct index (-1 = no wrong answer), replies]
+const Q=[
+['Which club does Emma support?',['Chelsea','Arsenal','Liverpool'],1,['Never.','A true Gunner. Correct.','Please leave this website.']],
+['What does Emma call disturbing other people?',['Doing violence','Spreading peace','Sending greetings'],0,['Correct. Peaceful people, beware.','Not quite, and you know it.','Sweet, but no.']],
+['Who said, “I feel safe and happy around you”?',['Emma','Buddy'],0,['Correct. And buddy has kept it safe.','You said it, Emma. Do not blame buddy.']],
+['Emma’s perfect Saturday is…',['Sleeping till noon','Football with friends','Eating nice food','All of the above'],-1,['A strong start.','Goal!','Priorities, noted.','The official answer. In that order.']],
+['When Emma goes quiet, she is probably…',['Tired','Plotting a prank','Hungry'],-1,['Let her rest.','Hide your shoes.','Feed her. Quickly.']],
+['“I will call you in five minutes” means…',['Five minutes','Two hours','Tomorrow, maybe'],-1,['Optimistic.','Peak Emma. Buddy has the data.','Buddy forgave you in advance.']],
+['What is the best compliment for a woman?',['You are beautiful','You are strong','You are a joy to be around','I trust you'],-1,['True, but only the start.','Strength is beautiful too.','The one that lasts.','The rarest and the best.']],
+['True or false: a woman can lead a class, play football and sleep through the afternoon.',['True','False'],0,['True. She is living proof.','Emma disagrees, loudly.']],
+['As class rep, Emma’s superpower is…',['Speaking up for others','Negotiating deadlines','Knowing everyone’s business'],-1,['Leaders speak for those who cannot.','The students thank you.','Information is power. Use it kindly.']],
+['What does a good friend do?',['Remembers your birthday','Listens in the dark','Forgives your small lies','All of the above'],-1,['A good start.','The best part.','Yes, buddy has done that.','Full marks.']],
+['What do you want most this year?',['Peace of mind','Big success','More laughter','Everything'],-1,['You will have it.','Go and get it.','Easy. Buddy will help.','Noted. The universe has been informed.']]];
+let qi=0,sc=0,tot=Q.filter(q=>q[2]>=0).length;
+function sq(){const b=$('#quiz'),q=Q[qi];if(!q){b.innerHTML=`<h3>You scored ${sc} out of ${tot} on the facts.</h3><p class="say">And on the rest, you were perfect. Every answer was Emma, and that is the right one.</p>`;fx(W/2,H/2,16);return}
+b.innerHTML=`<div class="q">Question ${qi+1} of ${Q.length}</div><h3>${q[0]}</h3>`+q[1].map((o,i)=>`<button class="o" data-i="${i}">${o}</button>`).join('')+'<p class="say"></p>';
+$$('.o').forEach(o=>o.onclick=()=>{const i=+o.dataset.i,ok=q[2]<0?null:i===q[2];$$('.o').forEach(x=>x.disabled=true);o.classList.add(ok===null?'pick':ok?'ok':'no');if(ok===false)$$('.o')[q[2]].classList.add('ok');if(ok)sc++;$('.say').textContent=q[3][i];setTimeout(()=>{qi++;sq()},2000)})}
+sq();
+$('#wishBtn').onclick=()=>{$('#wish').classList.add('show');fx(W/2,H/2,20)};
+</script></body></html>
